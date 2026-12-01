@@ -15,10 +15,10 @@ tags:
   - Soutien
   - Relation
   - Homme
-last_modified_at: 2026-10-15T21:00:00-05:00
+last_modified_at: 2026-11-30T23:45:00-06:00
 ---
 
-Il est deux heures du matin. Tu es dans un appartement que tu ne connais pas encore — ou dans une maison devenue trop grande. Ton téléphone est posé sur la table de nuit. Tu pourrais écrire à quelqu'un. Mais **à qui parler après une séparation**, à cette heure, sans avoir à te justifier ? Alors tu ne fais rien. Tu attends que ça passe. Encore une nuit de plus à traverser ça seul.
+Tu as écrit le message. Tu l'as relu. Puis tu l'as effacé — comme la dernière fois. **À qui parler après une séparation**, quand chaque phrase te semble trop lourde à poser sur quelqu'un ? Alors tu ne fais rien. Et tu traverses ça seul.
 
 Je suis Guillaume, papa de 2 enfants, en pleine procédure de divorce. Je partage ici ce que je vis, ce que j'ai appris, et ce que j'aurais aimé entendre quand tout s'est effondré pour moi.
 

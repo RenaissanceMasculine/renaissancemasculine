@@ -14,10 +14,10 @@ tags:
   - Prévention
   - Relation
   - Homme
-last_modified_at: 2026-11-26T23:55:00-06:00
+last_modified_at: 2026-11-30T23:45:00-06:00
 ---
 
-Il est deux heures du matin. À côté de toi, elle dort — ou fait semblant. Sur ton téléphone : « **pourquoi ma femme est distante** ». Ce sont les mots que tu n'oses dire à personne. Depuis des semaines, quelque chose s'est déplacé : les réponses courtes, le téléphone qui se retourne, les projets qu'elle ne propose plus. Tu refais le film en cherchant LA scène, le moment précis où tout a basculé.
+Les réponses courtes. Le téléphone qui se retourne. Les projets qu'elle ne propose plus. Quelque chose s'est déplacé, et la question t'habite : « **pourquoi ma femme est distante** » ? Tu refais le film en cherchant LA scène, le moment précis où tout a basculé.
 
 Peut-être que chez toi, c'est encore plus lourd : tu sais, ou tu soupçonnes, qu'elle est allée chercher ailleurs — et la question te dévore, jour et nuit.
 

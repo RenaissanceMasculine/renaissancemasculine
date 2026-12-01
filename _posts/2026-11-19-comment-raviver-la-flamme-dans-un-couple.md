@@ -14,10 +14,10 @@ tags:
   - Relation
   - Homme
   - Prévention
-last_modified_at: 2026-11-19T23:20:00-06:00
+last_modified_at: 2026-11-30T23:45:00-06:00
 ---
 
-Il est deux heures du matin. Tu fais défiler ton téléphone et tu tapes dans la barre de recherche les mots que tu n'oses dire à personne : « **comment raviver la flamme dans un couple** ». Elle dort de l'autre côté du lit — ou peut-être dans une autre pièce, « pour mieux dormir ». Depuis des semaines, vous ne vous parlez plus que de logistique : les enfants, les courses, les comptes, qui récupère qui jeudi.
+**Comment raviver la flamme dans un couple** qui ne se parle plus que de logistique ? Les enfants, les courses, les comptes, qui récupère qui jeudi. Le repas se termine dans le silence, et la soirée aussi. Elle dort de l'autre côté du lit — ou peut-être dans une autre pièce, « pour mieux dormir ».
 
 Parce que la vraie question n'est pas seulement « est-ce qu'elle va revenir ». C'est : **est-ce qu'un jour, quelqu'un va de nouveau te désirer — et est-ce que tu vas de nouveau avoir envie.**
 

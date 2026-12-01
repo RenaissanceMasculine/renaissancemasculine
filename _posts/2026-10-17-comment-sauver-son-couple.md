@@ -14,10 +14,10 @@ tags:
   - Relation
   - Homme
   - Infidélité
-last_modified_at: 2026-11-19T23:25:00-06:00
+last_modified_at: 2026-11-30T23:45:00-06:00
 ---
 
-Il est 2 h du matin. La maison dort, mais pas toi. Tu es là, téléphone à la main, à taper dans la barre de recherche exactement ces mots : « comment sauver son couple quand tout semble perdu ». Tu les as déjà tapés vingt fois cette semaine, avec des variantes, en espérant qu'une réponse, une seule, te dise enfin quoi faire.
+Le silence. Les fleurs. Les longues explications. Tu as tout essayé, et rien n'a bougé. La question te hante : **comment sauver son couple quand tout semble perdu** ?
 
 Tu as déjà lu des articles. Tu connais les signes, les étapes, la descente aux enfers. Tu sais nommer ce qui t'arrive. Mais savoir ne t'a pas apaisé : ça t'a laissé face à une question plus brutale encore. **Et maintenant, je fais quoi ?**
 

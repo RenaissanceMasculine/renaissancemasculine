@@ -14,10 +14,10 @@ tags:
   - Émotions
   - Infidélité
   - Homme
-last_modified_at: 2026-11-13T20:26:43-06:00
+last_modified_at: 2026-11-30T23:45:00-06:00
 ---
 
-Il est deux heures du matin. La colère ne te laisse pas dormir. Tu revois la scène pour la quarantième fois — et cette fois, tu dis ce que tu n'as pas dit. Tu cries ce que tu as gardé. Tu claques la porte. Dans ta tête, enfin, tu tiens debout.
+La colère monte par vagues — au volant, au bureau, au milieu d'un repas avec les enfants — et tu voudrais apprendre à canaliser sa colère au lieu de la subir. Tu revois la scène pour la quarantième fois. Cette fois, tu dis ce que tu n'as pas dit. Tu cries ce que tu as gardé. Tu claques la porte. Dans ta tête, enfin, tu tiens debout.
 
 Puis la scène se rejoue. Et la colère remonte, plus chaude qu'avant.
 

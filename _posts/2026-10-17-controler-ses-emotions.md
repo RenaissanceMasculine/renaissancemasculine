@@ -14,14 +14,12 @@ tags:
   - Relation
   - Homme
   - Mental
-last_modified_at: 2026-10-17T21:00:52-05:00
+last_modified_at: 2026-11-30T23:45:00-06:00
 ---
 
-Deux heures du matin. Tu es allongé dans le noir, les yeux ouverts, et tu repasses la dispute en boucle. Ce que tu as dit. Ce que tu n'aurais jamais dû dire. La porte qui claque.
+« **Contrôler ses émotions** ». Tu as cherché ces trois mots après la dernière explosion — celle pour un rien, celle dont tu as honte. La bonne recherche. Le mauvais objectif.
 
-Trois heures plus tôt, tu étais un homme raisonnable. Puis quelque chose a basculé, et tu as explosé. Tu ne te reconnais pas.
-
-Alors, au milieu de la nuit, tu as tapé ces trois mots : « contrôler ses émotions ». La bonne recherche. Le mauvais objectif.
+Depuis, tu joues l'homme calme : chaque mot pesé, chaque geste surveillé. Mais sous le calme, la scène tourne en boucle. Ce que tu as dit. Ce que tu n'aurais jamais dû dire. La porte qui claque.
 
 Parce que ce qui t'a fait exploser, ce n'est pas un manque de contrôle : c'est le contrôle lui-même.
 

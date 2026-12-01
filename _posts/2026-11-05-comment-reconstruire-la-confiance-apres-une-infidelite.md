@@ -15,10 +15,10 @@ tags:
   - Infidélité
   - Relation
   - Homme
-last_modified_at: 2026-11-05T23:10:15-06:00
+last_modified_at: 2026-11-30T23:45:00-06:00
 ---
 
-Il est 2 h du matin. La maison dort, ton écran éclaire ton visage, et tu relis pour la dixième fois la même page : « comment reconstruire la confiance après une infidélité ». Tu cherches une réponse qui te dise que c'est possible — et une autre qui te dise comment.
+Elle te jure que c'est fini, que tu peux vérifier son téléphone. Tu voudrais la croire — ton cœur ne suit pas. Tu cherches partout **comment reconstruire la confiance après une infidélité**.
 
 Parce que dehors, tout le monde a un avis. « Laisse-lui une chance. » « Pars, elle recommencera. » Et toi, tu es coincé entre deux envies qui s'entre-dévorent : tu veux que ça reparte, et tu ne crois plus un mot de ce qu'elle te dit.
 
