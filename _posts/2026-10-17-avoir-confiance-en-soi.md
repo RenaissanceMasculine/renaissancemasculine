@@ -14,7 +14,7 @@ tags:
   - Mental
   - Relation
 description: "Avoir confiance en soi après une infidélité ou une rupture : comprends pourquoi ta confiance s'est effondrée, et comment elle se reconstruit : par des preuves."
-last_modified_at: 2026-10-17T21:00:00-05:00
+last_modified_at: 2026-12-03T23:30:00-06:00
 ---
 
 Tu vois le bout du tunnel. Tu ne pleures plus tous les soirs. Tu dors, tu travailles, tu t'occupes des enfants. Et pourtant, ta confiance n'est pas revenue. Quand tu te regardes dans le miroir, tu ne crois plus en l'homme qui te regarde.
@@ -36,6 +36,11 @@ Une rupture ou une infidélité ne détruit donc pas seulement ta vie de couple.
 La douleur, elle, est propre. C'est le choc de la perte, de la trahison. Une blessure réelle, mais une blessure.
 
 La honte, c'est autre chose. La honte transforme la douleur en verdict sur ta valeur. « Elle est partie » devient « je ne vaux rien ». « Elle a choisi un autre » devient « je n'étais pas assez ». Ce n'est plus une épreuve que tu traverses : c'est une identité qu'on t'a collée.
+
+Et cette voix finit par parler plus fort que la douleur elle-même : « je me hais », « je suis nul », « je ne vaux rien ». Pourquoi elle s'installe après un effondrement, et comment commencer à te parler autrement, sont détaillés ici :
+
+{% assign post_url = '/homme/r%C3%A9silience/comment-arreter-de-se-hair/' %}
+{% include link-to-post.html %}
 
 ### La rumination rejoue l'échec jusqu'à lui donner raison
 
