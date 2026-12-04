@@ -14,7 +14,7 @@ tags:
   - Soutien
   - Émotions
   - Homme
-last_modified_at: 2026-10-31T22:22:35-05:00
+last_modified_at: 2026-12-03T23:30:00-06:00
 ---
 
 Tu es dans la cuisine. Ton fils te pose une question anodine, et la vague monte. Ta voix durcit. Tu te détestes avant même d'avoir fini ta phrase.
@@ -91,6 +91,11 @@ L'exercice n'empêche pas les vagues : il t'apprend à ne plus te noyer dedans. 
 Et quand la vague qui te submerge est la colère après une trahison — la rage, puis l'amertume qui s'installe — l'exercice te garde la tête froide, mais le travail de fond, celui d'apprendre à canaliser sa colère au lieu de la contenir, est ici :
 
 {% assign post_url = '/homme/%C3%A9motions/canaliser-sa-colere-apres-une-trahison/' %}
+{% include link-to-post.html %}
+
+Et quand la vague qui te submerge vient de toi-même — la voix qui te dit que tu es nul, que tu te hais — l'exercice te garde la tête froide, mais le travail de fond, celui d'arrêter de te traiter en ennemi, est ici :
+
+{% assign post_url = '/homme/r%C3%A9silience/comment-arreter-de-se-hair/' %}
 {% include link-to-post.html %}
 
 Et une limite honnête : si les vagues reviennent plusieurs fois par jour depuis des semaines, si tu dors trois heures par nuit depuis un mois, si tu noies tout ça dans l'alcool — un exercice ne suffira pas. Parler à un médecin ou à un psychologue n'est pas un aveu de faiblesse. C'est le même courage que celui qui t'a fait lire cet article jusqu'ici.
