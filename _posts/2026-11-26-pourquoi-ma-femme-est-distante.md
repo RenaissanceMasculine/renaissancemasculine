@@ -14,7 +14,7 @@ tags:
   - Prévention
   - Relation
   - Homme
-last_modified_at: 2026-11-30T23:45:00-06:00
+last_modified_at: 2026-12-10T23:30:00-06:00
 ---
 
 Les réponses courtes. Le téléphone qui se retourne. Les projets qu'elle ne propose plus. Quelque chose s'est déplacé, et la question t'habite : « **pourquoi ma femme est distante** » ? Tu refais le film en cherchant LA scène, le moment précis où tout a basculé.
@@ -110,6 +110,11 @@ Si cette page n'est pas la tienne, aucune injonction. Et dans tous les cas : la 
 ## Une limite honnête, avant de conclure
 
 Si la distance est devenue du mépris quotidien, si les mensonges continuent, si la séparation est en cours — combler des manques n'est pas le premier chantier : commence par poser la situation, lucidement, pour savoir de quoi elle est faite et ce que tu décides.
+
+Et si tu sais déjà qu'elle est allée chercher ailleurs, le chantier n'est plus le même : la blessure est là, et la question devient comment la traverser sans y laisser ton identité :
+
+{% assign post_url = '/homme/r%C3%A9silience/tourner-la-page-apres-une-trahison/' %}
+{% include link-to-post.html %}
 
 Et si ce silence te ronge trop profondément — si tu ne dors plus depuis des semaines, si tu noies tout ça dans l'alcool, ou si des pensées de te faire du mal s'installent — un article ne suffit pas. Parle-en à un médecin ou à un psychologue : ce n'est pas un aveu de faiblesse, c'est le geste d'un homme qui prend sa situation au sérieux.
 
