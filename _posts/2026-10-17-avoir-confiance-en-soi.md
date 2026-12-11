@@ -14,7 +14,7 @@ tags:
   - Mental
   - Relation
 description: "Avoir confiance en soi après une infidélité ou une rupture : comprends pourquoi ta confiance s'est effondrée, et comment elle se reconstruit : par des preuves."
-last_modified_at: 2026-10-17T21:00:00-05:00
+last_modified_at: 2026-12-10T23:30:00-06:00
 ---
 
 Tu vois le bout du tunnel. Tu ne pleures plus tous les soirs. Tu dors, tu travailles, tu t'occupes des enfants. Et pourtant, ta confiance n'est pas revenue. Quand tu te regardes dans le miroir, tu ne crois plus en l'homme qui te regarde.
@@ -84,6 +84,11 @@ Et tu n'as pas besoin de te « reconstruire » à coups de volonté. Le vrai tra
 Je ne vais pas te vendre du rêve. La confiance en soi après une infidélité ne revient pas en un clic. Personne ne te redonnera la foi en toi-même en une phrase, en un week-end, en une vidéo.
 
 Elle revient comme elle est partie : par accumulation. Des centaines de petites preuves, posées une à une, jour après jour. C'est lent. C'est ingrat, les premières semaines. Et c'est exactement pour ça que ça tient : parce que c'est réel.
+
+Et cette reconstruction ne reste pas suspendue en l'air : elle s'inscrit dans un chemin plus large, celui de sortir plus fort après une trahison — comment la page se tourne vraiment, et les pièges qui la gardent ouverte :
+
+{% assign post_url = '/homme/r%C3%A9silience/tourner-la-page-apres-une-trahison/' %}
+{% include link-to-post.html %}
 
 ## Ce qui reste entre tes mains
 
