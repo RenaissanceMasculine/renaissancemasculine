@@ -69,6 +69,11 @@ Et si ta confiance en toi s'est effondrée avec tout le reste : elle ne se répa
 
 Le pardon n'est pas un bouton. On ne se force pas à tourner la page : une page qu'on a forcée reste ouverte derrière soi. Ce qui est en jeu ici, ce n'est pas de cultiver la colère — c'est de laisser le temps faire son œuvre avant de déclarer l'affaire classée.
 
+Et si le pardon que tu forces concerne d'abord toi-même — tes erreurs, tes réactions de la crise, la façon dont tu te punis depuis — c'est un autre terrain, avec son exercice :
+
+{% assign post_url = '/homme/soutien/se-pardonner-ses-erreurs/' %}
+{% include link-to-post.html %}
+
 ### Attendre d'aller mieux pour reprendre ta vie
 
 Tu te dis que tu reprendras quand ça ira mieux : le sport, les amis, ce projet mis en pause. Sauf que la vie en pause ne guérit pas — elle entretient la pause. **Ce n'est pas la clarté qui déclenche l'action, c'est l'action qui ramène la clarté.**

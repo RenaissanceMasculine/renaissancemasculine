@@ -120,6 +120,11 @@ Au début, l'espace entre la vague et ta réponse est de zéro seconde : tu expl
 
 Parce que ce n'est pas la vague qui décide de la soirée, de la discussion, de l'image que tes enfants garderont de leur père. C'est ce qui se passe dans ces quelques secondes.
 
+Et quand ce qui tourne en boucle n'est plus la colère mais la culpabilité — le reproche que tu te fais pour tes erreurs, le procès qui se rouvre chaque soir — le travail du pardon de soi est ici :
+
+{% assign post_url = '/homme/soutien/se-pardonner-ses-erreurs/' %}
+{% include link-to-post.html %}
+
 La vague ne te demande pas la permission. Ta réponse, si.
 
 ## Et maintenant, le plan
