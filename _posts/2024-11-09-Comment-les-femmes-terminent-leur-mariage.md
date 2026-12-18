@@ -38,6 +38,11 @@ Le rejet peut déclencher de la colère, voire de la rage, chez un partenaire ro
 
 Aujourd'hui, la plupart des femmes de la société occidentale ne vivent pas dans la peur des hommes, mais cela est certainement quelque chose de nouveau. Dans le passé, mettre fin à une relation était dangereux pour les femmes, et, à la base, c'est pourquoi les femmes transitionnent leurs partenaires romantiques en amis ; simplement pour éviter d'éveiller la colère chez les hommes.
 
+Pour situer le phénomène à l'échelle : les femmes initient la majorité des divorces, et les ruptures suivent des schémas mesurables — durée avant divorce, causes citées, taux par pays :
+
+{% assign post_url = '/infid%C3%A9lit%C3%A9/relation/Marriage-et-divorce/' %}
+{% include link-to-post.html %}
+
 
 Malheureusement, transitionner quelqu'un d'une relation romantique à une amitié peut prendre beaucoup de temps - et cela peut causer beaucoup de confusion et de douleur inutile. Comme Michelle Langley  l'explique dans "Women's Infidelity II", les femmes utilisent souvent, ou du moins essaient d'utiliser, la même approche pour mettre fin à leur mariage que celle qu'elles ont utilisée avec leurs petits amis avant de se marier. Le problème, cependant, est que le processus de "transformer un partenaire romantique en ami" ne fonctionne pas sur les maris de la même manière qu'il fonctionne sur les petits amis. 
 

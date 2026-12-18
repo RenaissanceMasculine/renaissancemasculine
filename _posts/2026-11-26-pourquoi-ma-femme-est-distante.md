@@ -64,6 +64,9 @@ La thérapeute Shirley Glass, spécialiste de l'infidélité (*Not "Just Friends
 
 Chez toi, ça a peut-être pris cette allure : le collègue qui « la comprend tellement ». Le téléphone posé face contre la table. Puis le jour où tu découvres que tout ce qu'elle ne te disait plus, elle le disait à quelqu'un d'autre.
 
+{% assign post_url = '/infid%C3%A9lit%C3%A9/homme/Liaison-emotionelle-Est-ce-moins-grave/' %}
+{% include link-to-post.html %}
+
 ### Est-ce de ma faute si elle est allée voir ailleurs ?
 
 Non. Et rappelle-toi ça sans jamais le lâcher : **comprendre le mécanisme n'est pas endosser ses choix.** Un besoin non comblé n'a jamais forcé personne à mentir. Elle pouvait parler. Elle pouvait demander. Elle pouvait partir. Elle a choisi de te tromper : ce choix-là est le sien, et il n'est pas de ta faute.
