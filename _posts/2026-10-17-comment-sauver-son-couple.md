@@ -21,6 +21,9 @@ Le silence. Les fleurs. Les longues explications. Tu as tout essayé, et rien n'
 
 Tu as déjà lu des articles. Tu connais les signes, les étapes, la descente aux enfers. Tu sais nommer ce qui t'arrive. Mais savoir ne t'a pas apaisé : ça t'a laissé face à une question plus brutale encore. **Et maintenant, je fais quoi ?**
 
+{% assign post_url = '/infid%C3%A9lit%C3%A9/homme/Les-signes-infidelite/' %}
+{% include link-to-post.html %}
+
 Je suis Guillaume, papa de 2 enfants, en pleine procédure de divorce. Et je peux te dire ce que j'aurais voulu entendre à ce moment précis : « tout semble perdu » n'est pas un verdict. C'est un état émotionnel. Il y a un chemin pour en sortir — pas en multipliant les gestes de panique, mais en arrêtant de faire ce qui tue tes chances.
 
 Cet article va te montrer les trois erreurs qui enterrent toute reconstruction, et ce que tu contrôles vraiment, aujourd'hui, quoi qu'elle décide.
