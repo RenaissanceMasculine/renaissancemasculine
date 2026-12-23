@@ -80,6 +80,11 @@ Reste la question de fond : qui es-tu quand plus personne ne te regarde ?
 
 Tant que ta valeur dépend du regard de l'autre — elle, ou n'importe qui — tu restes un thermomètre : ton état monte et descend avec la température de la pièce. Se reconstruire après une trahison, c'est apprendre à devenir autre chose : un thermostat. Celui qui décide de sa propre température.
 
+Ce réflexe de te construire dans le regard de l'autre a un portrait connu — celui du « Nice Guy » qui s'oublie pour être aimé :
+
+{% assign post_url = '/homme/Fleau-Nice-guy/' %}
+{% include link-to-post.html %}
+
 Tu n'es pas la voix qui te condamne dans ta tête — tu es celui qui l'entend. Il y a une différence, et cette différence est un espace. Dans cet espace, tu peux choisir de ne plus croire le verdict.
 
 Et tu n'as pas besoin de te « reconstruire » à coups de volonté. Le vrai travail, c'est l'inverse : retirer. Retirer la honte, la culpabilité, la peur — tout ce qui n'est pas toi — jusqu'à ce qu'il ne reste que l'homme qui était là avant.

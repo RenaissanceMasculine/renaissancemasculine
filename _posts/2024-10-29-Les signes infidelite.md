@@ -20,8 +20,6 @@ Bien que ce soient généralement les hommes qui portent le fardeau d'être accu
 
 Si vous soupçonnez votre femme de vous tromper, j'ai listé quelques-uns des signes qui pourraient étayer votre intuition initiale.
 
-[//]: # "TODO: **Recommandé : 3 manières astucieuses de découvrir si votre femme vous trompe**"
-
 ## 1. Elle devient émotionnellement distante.
 C'est peut-être l'un des signes les plus clairs que quelque chose ne va pas dans votre relation. 
 Chaque fois que les femmes deviennent émotionnellement distantes, cela signifie potentiellement qu'elles obtiennent un soutien émotionnel ailleurs, et la tromperie peut être une possibilité ici.
@@ -109,15 +107,10 @@ Sans oublier qu'elle pourrait vous accuser de la tromper à votre tour !
 Notez que ce sont également des signes de comportement abusif, ce qui n'est pas sain pour votre relation, qu'elle vous trompe ou non.
 Si vous ne pouvez pas obtenir de réponse directe et le réconfort dont vous avez besoin, il est peut-être temps d'envisager de la prendre en flagrant délit. 
 
-[//]: # "TODO: Si vous ne savez pas quoi faire ni par où commencer, ce guide peut vous aider."
-
-
 Un mot pour les âmes lasses:
 En fin de compte, il n'y a aucun moyen de confirmer ou d'infirmer vos soupçons avec ces seuls signes. Vous pouvez soit les confronter à ce sujet, soit les prendre en flagrant délit de manière dévastatrice.
 
 *******************************
 {% include cta.html %}
-
-[//]: # "TODO: Je vous recommande donc de lire cet article sur la façon de démasquer un tricheur."
 
 

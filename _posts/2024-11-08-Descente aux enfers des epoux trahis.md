@@ -79,5 +79,3 @@ Faites une évaluation honnête pour déterminer si vous pensez pouvoir gérer v
 
 *******************************
 {% include cta.html %}
-
-[//]: # "TODO: Si vous n'avez pas lu les livres sur l'infidélité féminine, c'est là que vous devez commencer. Vous découvrirez exactement ce que pense, ressent et prévoit votre femme - afin que vous puissiez cesser d'analyser et cesser de fonctionner avec une mentalité qui mène au divorce."
