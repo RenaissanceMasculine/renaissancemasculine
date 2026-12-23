@@ -37,6 +37,11 @@ La douleur, elle, est propre. C'est le choc de la perte, de la trahison. Une ble
 
 La honte, c'est autre chose. La honte transforme la douleur en verdict sur ta valeur. « Elle est partie » devient « je ne vaux rien ». « Elle a choisi un autre » devient « je n'étais pas assez ». Ce n'est plus une épreuve que tu traverses : c'est une identité qu'on t'a collée.
 
+Et cette voix finit par parler plus fort que la douleur elle-même : « je me hais », « je suis nul », « je ne vaux rien ». Pourquoi elle s'installe après un effondrement, et comment commencer à te parler autrement, sont détaillés ici :
+
+{% assign post_url = '/homme/r%C3%A9silience/comment-arreter-de-se-hair/' %}
+{% include link-to-post.html %}
+
 ### La rumination rejoue l'échec jusqu'à lui donner raison
 
 Et puis il y a les nuits. Ton cerveau rejoue le film. Encore. Et encore.
