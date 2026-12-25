@@ -52,7 +52,10 @@ Chaque jugement sur ta souffrance ajoute une couche de souffrance. La première 
 
 Alors quoi, concrètement ? Les psychologues appellent cela la croissance post-traumatique (Tedeschi & Calhoun) — pas un concept de développement personnel : un processus documenté, celui par lequel la douleur devient un révélateur. En sortir plus fort, c'est plus simple que les belles phrases : c'est ce que la crise a mis à nu, quand tout le reste s'est effondré. **Tes limites** — ce que tu n'accepteras plus jamais, ou plus de la même façon. **Tes valeurs** — ce qui tient encore debout quand tout s'écroule. **Ta capacité à tenir** — devant tes enfants, un mardi ordinaire, alors que ton monde est en miettes.
 
-Tu le vois sans le nommer : des choses qui t'auraient effondré avant la crise, tu les portes aujourd'hui. Ça, c'est déjà la force qui pousse. Tu ne la fabriques pas — tu la découvres.
+Tu le vois sans le nommer : des choses qui t'auraient effondré avant la crise, tu les portes aujourd'hui. Ça, c'est déjà la force qui pousse. Tu ne la fabriques pas — tu la découvres. Et quand la pensée de tes enfants te ramène à ta responsabilité de père, le chemin pour leur dire le divorce sans les briser tout en gardant ta place est ici :
+
+{% assign post_url = '/homme/r%C3%A9silience/dire-le-divorce-aux-enfants/' %}
+{% include link-to-post.html %}
 
 Et si ta confiance en toi s'est effondrée avec tout le reste : elle ne se répare pas par des affirmations devant le miroir, mais par des preuves. Le chemin complet est ici :
 

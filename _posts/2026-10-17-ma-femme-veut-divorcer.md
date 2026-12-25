@@ -57,6 +57,11 @@ Tu ne peux pas décider à sa place. Mais tu peux décider comment tu te tiens. 
 
 4. **Te faire accompagner tôt, plutôt que seul trop tard.** Un avocat pour comprendre tes droits — pas pour partir en guerre — et un espace pour poser ta tête : un homme de confiance, un thérapeute, des hommes qui ont traversé la même tempête. Plus tu attends, plus tu prends tes décisions dans le brouillard.
 
+Quand vient le moment d'expliquer la séparation aux enfants sans les briser et de tenir ta place de père, les repères concrets sont détaillés ici :
+
+{% assign post_url = '/homme/r%C3%A9silience/dire-le-divorce-aux-enfants/' %}
+{% include link-to-post.html %}
+
 Comprendre comment elle en est arrivée là ne la fera pas revenir, mais ça t'évite d'agir à l'aveugle. J'ai décortiqué les étapes du désengagement, une à une :
 
 {% assign post_url = '/infid%C3%A9lit%C3%A9/homme/Comment-les-femmes-terminent-leur-mariage/' %}
