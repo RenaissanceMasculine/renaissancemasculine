@@ -40,7 +40,10 @@ Et voilà ce que tu ne vois pas : cette épreuve est extrêmement commune. La pe
 
 Reste la conséquence la plus dangereuse : **la douleur qu'on ne partage pas ne disparaît pas. Elle fermente.** Elle ressort en rumination nocturne, en irritabilité avec tes enfants, en fatigue que le sommeil ne répare pas. Tout cela n'est pas « toi qui craques ». C'est une pression qui n'a trouvé aucune sortie.
 
-Ce que je veux te dire avant tout le reste : **traverser ça seul n'est pas une force.** C'est la façon la plus douloureuse de le traverser. Et surtout, c'est celle qui tient le moins longtemps.
+Ce que je veux te dire avant tout le reste : **traverser ça seul n'est pas une force.** C'est la façon la plus douloureuse de le traverser. Et surtout, c'est celle qui tient le moins longtemps. Quand tu cherches à protéger tes enfants tout en gardant ta place de père, les repères pour leur dire le divorce sans les briser sont ici :
+
+{% assign post_url = '/homme/r%C3%A9silience/dire-le-divorce-aux-enfants/' %}
+{% include link-to-post.html %}
 
 ## À qui parler après une séparation : les 6 soutiens, un par un
 
