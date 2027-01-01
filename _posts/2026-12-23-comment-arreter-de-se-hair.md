@@ -14,7 +14,7 @@ tags:
   - Résilience
   - Émotions
   - Homme
-last_modified_at: 2026-12-03T23:30:00-06:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 
 « Je me hais. »

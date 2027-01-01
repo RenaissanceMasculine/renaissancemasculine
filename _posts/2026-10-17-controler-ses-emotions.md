@@ -14,7 +14,7 @@ tags:
   - Relation
   - Homme
   - Mental
-last_modified_at: 2026-11-30T23:45:00-06:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 
 « **Contrôler ses émotions** ». Tu as cherché ces trois mots après la dernière explosion — celle pour un rien, celle dont tu as honte. La bonne recherche. Le mauvais objectif.
@@ -126,6 +126,10 @@ Mais ton phare, lui, t'appartient.
 Dans le conflit, sois le phare. Ses émotions sont la mer — parfois calme, souvent déchaînée. Un phare ne crie pas sur les vagues pour qu'elles s'arrêtent. Il ne les combat pas. Il les **attend** : il reste planté sur son rocher, il éclaire le brouillard, il répond — et la mer finit par se calmer d'elle-même.
 
 C'est ça, gérer ses émotions : non pas supprimer la tempête intérieure, mais rester debout pendant qu'elle passe, et choisir ta réponse au lieu de la subir. Gérer, c'est être le thermostat de ta vie : tu règles ta température.
+
+## Une limite honnête, avant de conclure
+
+Comprendre le hijack et apprendre à gérer tes émotions change beaucoup de choses — mais si tes explosions débordent chaque semaine, si tu ne récupères plus ton sommeil, si l'alcool devient ton seul frein ou si la colère tourne contre toi, un article ne suffit pas. Parle-en à un médecin ou à un psychologue : ce n'est pas un aveu d'impuissance, c'est le geste lucide d'un homme qui refuse de laisser la tempête décider à sa place. Et tu n'as pas à faire ce travail en vase clos : échanger avec des hommes qui vivent la même chose est souvent plus simple qu'avec certains proches, tandis qu'un professionnel traite la blessure de fond — les deux se complètent.
 
 ## Et maintenant, le plan
 

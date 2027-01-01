@@ -1,571 +1,144 @@
 ---
-title: "Statistiques sur le divorce et l'infidélité."
+title: "Statistiques sur le divorce et l'infidélité"
 author: "Guillaume"
+description: "Statistiques sur le divorce et l'infidélité en France et dans le monde occidental : chiffres clés, divorce gris, causes citées et sources officielles."
 image: 
-  path: /images/infidelite-hero.png
+  path: /images/divorce-stats.png
   thumbnail: /images/divorce-stats.png
-  caption: "Le divorce n'est pas ne fatalité. Vous avez le temps de sauver votre mariage en agissant!"
+  caption: "Le divorce n'est pas une fatalité. Vous avez le temps de sauver votre mariage en agissant."
 categories:
   - Infidélité
   - Relation
 tags:
   - Infidélité
   - Relation
-last_modified_at: 2024-11-06T21:00:52-05:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
-Une Plongée Statistique dans le Divorce et l'Infidélité dans le Monde Occidental.
 
+Une plongée statistique dans le divorce et l'infidélité dans le monde occidental.
 
-<!-- <a href="/infography/divorce-et-infidelity.html" target="_blank">Voir l'infographie sur le divorce</a> -->
+Quand votre couple traverse une crise, regarder les chiffres aide parfois à prendre du recul. Non pas pour vous résigner — ni pour minimiser ce que vous vivez — mais pour remettre votre situation dans un contexte plus large, loin de la panique et des idées reçues.
 
-<html lang="fr" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    <!-- Chosen Palette: Brilliant Blues -->
-    <!-- Application Structure Plan: The infographic follows a top-down narrative structure. It begins with global statistics for context, then covers temporal trends, primary causes for divorce, and finally modern societal influences. The sociology section has been removed as per user request. A collapsible references section has been added at the end. The layout has been updated to a vertical stack for several key sections for improved linear flow. -->
-    <!-- Visualization & Content Choices:
-        - Divorce/Infidelity Rates: Goal: Compare. Method: Two ordered Vertical Bar Charts (Chart.js/Canvas). Justification: Direct, high-impact comparison of national statistics. Confirms NO SVG.
-        - Gray Divorce Trend: Goal: Change. Method: A dual-axis Line Chart (Chart.js/Canvas). Justification: Perfectly illustrates the paradoxical trends of overall decline vs. demographic-specific increase. Confirms NO SVG.
-        - Reasons for Divorce: Goal: Compare/Composition. Method: Donut Chart (Chart.js/Canvas). Justification: Clearly shows the proportional weight of different causal factors. Confirms NO SVG.
-        - Modern Influences: Goal: Inform. Method: Styled HTML cards with Unicode characters (📱, ♀️) for icons. Justification: Provides a clean, visually symbolic representation of concepts. Confirms NO SVG.
-    -->
-    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
-</head>
-<body class="text-gray-800">
+Les taux de dissolution conjugale et d'infidélité varient considérablement d'un pays occidental à l'autre, reflétant des cadres juridiques, sociaux et culturels différents. Voici un état des lieux synthétique des principales tendances observées dans les données statistiques internationales.
 
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #ffffff; /* Swapped to white */
-        }
-        .card-bg {
-            background-color:rgb(242, 245, 248); /* Light Blue from Palette */
-        }
-        .chart-container {
-            position: relative;
-            width: 100%;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-            height: 350px; /* Reduced height */
-            max-height: 45vh; /* Reduced max-height */
-        }
-        .horizontal-chart-container {
-            position: relative;
-            width: 100%;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-            height: 600px; /* Taller for more countries */
-        }
-        .duration-chart-container {
-             position: relative;
-            width: 100%;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-            height: 400px;
-        }
-        .line-chart-container {
-            position: relative;
-            width: 100%;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-            height: 400px;
-            max-height: 50vh;
-        }
-        @media (min-width: 768px) {
-            .line-chart-container {
-                height: 450px;
-            }
-        }
-        .stat-number {
-            color: #FF5A5F; /* Accent Red from Palette */
-            font-weight: 800;
-        }
-        .header-bg {
-            background-color: #0B3954; /* Dark Blue from Palette */
-        }
-        .section-title {
-            color: #0B3954; /* Dark Blue from Palette */
-            font-weight: 800;
-        }
-        .accent-color {
-             color: #FF5A5F;
-        }
-        .accordion-content {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.5s ease-in-out;
-        }
-    </style>
+## Statistiques du divorce : comparaison internationale
 
-    <!-- <header class="header-bg text-white text-center p-8 md:p-12">
-        <h2 class="text-4xl md:text-6xl font-extrabold tracking-tight">L'UNION MODERNE</h2>
-        <p class="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-blue-200">Une Plongée Statistique dans le Divorce et l'Infidélité dans le Monde Occidental</p>
-    </header> -->
+La probabilité qu'un mariage se termine par un divorce au cours d'une vie diffère nettement des taux bruts annuels de divorce. De la même façon, les taux d'infidélité auto-déclarée dans les enquêtes sont très sensibles à la méthodologie employée et à la définition même de l'infidélité.
 
-    <main class="container mx-auto p-4 md:p-6">
+### Probabilité de divorce au cours de la vie (%)
 
-        <section id="global-divide" class="py-12">
-            <div class="text-center mb-8">
-                <h2 class="text-3xl md:text-4xl section-title">Statistiques du Divorce : Comparaison Internationale</h2>
-                <p class="max-w-3xl mx-auto mt-2 text-gray-700">Les taux de dissolution conjugale et d'infidélité varient considérablement entre les nations occidentales, reflétant des paysages juridiques, sociaux et culturels divers. Certaines projections de divorce sur une vie sont particulièrement élevées, tandis que l'infidélité auto-déclarée révèle un large éventail de comportements.</p>
-            </div>
-            <div class="grid grid-cols-1 gap-12">
-                <div class="card-bg rounded-lg shadow-xl p-6">
-                    <h3 class="text-xl font-bold text-center text-gray-800 mb-4">Probabilité de Divorce au Cours de la Vie (%)</h3>
-                    <div class="chart-container">
-                        <canvas id="divorceRateChart"></canvas>
-                    </div>
-                     <p class="text-xs text-center mt-4 text-gray-500">Ce graphique montre le pourcentage estimé de mariages qui devraient se terminer par un divorce au cours d'une vie, ce qui diffère des taux bruts annuels de divorce.</p>
-                </div>
-                <div class="card-bg rounded-lg shadow-xl p-6">
-                    <h3 class="text-xl font-bold text-center text-gray-800 mb-4">Infidélité Auto-Déclarée (%)</h3>
-                    <div class="horizontal-chart-container">
-                        <canvas id="infidelityRateChart"></canvas>
-                    </div>
-                    <p class="text-xs text-center mt-4 text-gray-500">Pourcentage d'adultes ayant admis avoir été infidèles dans des sondages. Les taux sont très sensibles à la méthodologie et à la définition de "l'infidélité".</p>
-                </div>
-                 <div class="card-bg rounded-lg shadow-xl p-6">
-                    <h3 class="text-xl font-bold text-center text-gray-800 mb-4">Durée Moyenne du Mariage avant Divorce (Années)</h3>
-                    <div class="duration-chart-container">
-                        <canvas id="durationChart"></canvas>
-                    </div>
-                    <p class="text-xs text-center mt-4 text-gray-500">Durée médiane ou moyenne en années. Les barres représentent des fourchettes (ex: de la séparation au divorce) lorsque les données le permettent.</p>
-                </div>
-            </div>
-        </section>
+| Pays | Estimation sur une vie (%) |
+|---|---:|
+| Portugal | 92 % |
+| Espagne | 86 % |
+| France | 55 % |
+| États-Unis | 45 % |
+| Australie | 43 % |
+| Royaume-Uni | 42 % |
+| Canada | 38 % |
+| Allemagne | 36 % |
 
-        <section id="trends" class="py-12">
-            <div class="card-bg rounded-lg shadow-xl p-6 md:p-8">
-                <div class="text-center mb-6">
-                    <h2 class="text-3xl md:text-4xl section-title">Évolution des Tendances du Divorce et "Divorce Gris"</h2>
-                    <p class="max-w-3xl mx-auto mt-2 text-gray-700">Les taux de divorce globaux ont chuté dans de nombreux pays, mais une contre-tendance frappante a émergé : le "divorce gris" chez les couples plus âgés est en hausse.</p>
-                </div>
-                <div class="grid grid-cols-1 gap-8">
-                    <div>
-                        <div class="line-chart-container">
-                            <canvas id="trendsChart"></canvas>
-                        </div>
-                    </div>
-                    <div class="text-center mt-6">
-                        <h3 class="text-2xl font-bold section-title">Le Paradoxe du "Divorce Gris"</h3>
-                        <p class="mt-2 text-gray-600 max-w-2xl mx-auto">Aux États-Unis, alors que le taux de divorce général a atteint son plus bas niveau en 50 ans, le taux pour les personnes de 65 ans et plus a <span class="stat-number text-2xl">triplé</span> depuis les années 1990. Cela met en lumière un changement démographique majeur, car l'allongement de l'espérance de vie et l'évolution des attentes redéfinissent les relations plus tard dans la vie.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+*Ces ordres de grandeur représentent des projections de rupture conjugale et doivent être lus avec prudence selon les périodes et les sources nationales.*
 
-        <section id="breaking-point" class="py-12">
-             <div class="text-center mb-8">
-                <h2 class="text-3xl md:text-4xl section-title">Principales Causes de Divorce : Infidélité et Engagement</h2>
-                <p class="max-w-3xl mx-auto mt-2 text-gray-700">Bien que de nombreux facteurs contribuent à la rupture conjugale, l'infidélité se classe constamment comme un catalyseur principal, servant souvent de "goutte d'eau qui fait déborder le vase" dans une relation déjà tendue.</p>
-            </div>
-             <div class="grid grid-cols-1 gap-12">
-                <div class="card-bg rounded-lg shadow-xl p-6">
-                    <h3 class="text-xl font-bold text-center text-gray-800 mb-4">Principales Raisons de Divorce Citées (%)</h3>
-                    <div class="chart-container">
-                        <canvas id="reasonsChart"></canvas>
-                    </div>
-                </div>
-                <div class="card-bg rounded-lg shadow-xl p-6">
-                    <h3 class="text-2xl font-bold text-gray-800">Le Rôle de l'Infidélité</h3>
-                    <p class="mt-2 text-gray-600">Dans 160 cultures, l'infidélité est la cause la plus citée de divorce. Dans des études spécifiques, jusqu'à <span class="stat-number text-3xl">59.6%</span> des individus la citent comme un facteur majeur. Cependant, elle est souvent précédée par des problèmes plus profonds.</p>
-                </div>
-                 <div class="card-bg rounded-lg shadow-xl p-6">
-                    <h3 class="text-2xl font-bold text-gray-800">Plus qu'une Seule Cause</h3>
-                    <p class="mt-2 text-gray-600">La raison la plus couramment citée est en fait un <span class="stat-number text-3xl">Manque d'Engagement</span> (75%), ce qui suggère que l'infidélité est souvent le symptôme d'une relation déjà émotionnellement fracturée.</p>
-                </div>
-            </div>
-        </section>
-        
-        <section id="modern-influences" class="py-12">
-            <div class="text-center mb-8">
-                <h2 class="text-3xl md:text-4xl section-title">Impact de la Technologie et des Normes Sociales sur les Couples</h2>
-                <p class="max-w-3xl mx-auto mt-2 text-gray-700">Les relations d'aujourd'hui sont façonnées par la technologie et l'évolution des valeurs sociales.</p>
-            </div>
-            <div class="grid grid-cols-1 gap-8">
-                 <div class="card-bg rounded-lg shadow-xl p-6 flex items-start space-x-4">
-                    <div class="text-5xl accent-color">📱</div>
-                    <div>
-                        <h3 class="text-xl font-bold text-gray-800">Le Paradoxe Technologique</h3>
-                        <p class="mt-1 text-gray-600">Les réseaux sociaux aident à former plus d'un tiers des mariages américains, pourtant une utilisation intensive est liée à un risque de divorce 20% plus élevé. La "cyber-infidélité" facilite la tromperie, mais aussi sa découverte, créant une nouvelle complexité et méfiance.</p>
-                    </div>
-                 </div>
-                 <div class="card-bg rounded-lg shadow-xl p-6 flex items-start space-x-4">
-                    <div class="text-5xl accent-color">♀️</div>
-                    <div>
-                        <h3 class="text-xl font-bold text-gray-800">Indépendance Économique Féminine</h3>
-                        <p class="mt-1 text-gray-600">Avec l'augmentation du pouvoir économique des femmes, la dépendance financière n'est plus une raison principale pour rester dans un mariage malheureux. Les femmes initient désormais 60-70% des divorces, libres de quitter des relations insatisfaisantes.</p>
-                    </div>
-                 </div>
-            </div>
-        </section>
-        
-        <section id="references" class="py-12">
-            <div class="card-bg rounded-lg shadow-xl p-6 md:p-8">
-                <button id="accordion-header" class="w-full flex justify-between items-center text-left">
-                    <h2 class="text-2xl section-title">Références sur les statistiques de divorce</h2>
-                    <span id="accordion-arrow" class="text-3xl text-blue-800 transform transition-transform duration-300">▼</span>
-                </button>
-                <div id="accordion-content" class="accordion-content mt-4 border-t pt-4">
-                    <ul class="list-disc list-inside space-y-2 text-gray-700">
-                        <li>
-                            <strong>OCDE (Organisation de Coopération et de Développement Économiques) :</strong> Données sur la famille et le mariage. 
-                            <a href="https://data.oecd.org/families.htm" target="_blank" class="text-blue-600 hover:underline">Accéder aux données de l'OCDE</a>
-                        </li>
-                        <li>
-                            <strong>INSEE (Institut national de la statistique et des études économiques), France :</strong> Statistiques sur les mariages et les divorces en France. 
-                            <a href="https://www.insee.fr/fr/themes/theme/2.4" target="_blank" class="text-blue-600 hover:underline">Consulter les statistiques de l'INSEE</a>
-                        </li>
-                        <li>
-                            <strong>Office for National Statistics (ONS), Royaume-Uni :</strong> Publications sur le divorce en Angleterre et au Pays de Galles.
-                             <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/divorce" target="_blank" class="text-blue-600 hover:underline">Voir les données de l'ONS</a>
-                        </li>
-                         <li>
-                            <strong>U.S. Centers for Disease Control and Prevention (CDC), États-Unis :</strong> Données du National Center for Health Statistics (NCHS) sur le mariage et le divorce.
-                             <a href="https://www.cdc.gov/nchs/fastats/marriage-divorce.htm" target="_blank" class="text-blue-600 hover:underline">Explorer les données du CDC</a>
-                        </li>
-                         <li>
-                            <strong>Statistique Canada :</strong> Données sur les divorces au Canada.
-                             <a href="https://www150.statcan.gc.ca/n1/pub/11-630-x/2022001/c-g/c-g03-fra.htm" target="_blank" class="text-blue-600 hover:underline">Visiter Statistique Canada</a>
-                        </li>
-                         <li>
-                            <strong>Australian Bureau of Statistics (ABS), Australie :</strong> Statistiques sur les mariages et les divorces.
-                             <a href="https://www.abs.gov.au/statistics/people/people-and-communities/marriages-and-divorces-australia" target="_blank" class="text-blue-600 hover:underline">Consulter les données de l'ABS</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+### Infidélité auto-déclarée dans les enquêtes (%)
 
-    </main>
-    
-   <!--  <footer class="header-bg text-white mt-12">
-        <div class="container mx-auto px-6 py-8 text-center">
-            <p class="text-blue-200">Cette infographie visualise des données synthétisées du rapport : "Divorce et Infidélité dans le Monde Occidental : Une Analyse Statistique."</p>
-            <p class="text-xs text-blue-300 mt-2">Toutes les données sont à titre informatif. Les méthodologies et normes de rapport varient selon la source et le pays.</p>
-        </div>
-    </footer> -->
+| Pays | Taux auto-déclaré (%) |
+|---|---:|
+| Danemark | 46 % |
+| Allemagne | 45 % |
+| Italie | 45 % |
+| France | 43 % |
+| Norvège | 41 % |
+| Belgique | 40 % |
+| Espagne | 39 % |
+| Royaume-Uni | 36 % |
+| Canada | 36 % |
+| États-Unis | 35 % |
+| Pays-Bas | 35 % |
+| Suède | 35 % |
+| Portugal | 35 % |
+| Autriche | 35 % |
+| Islande | 35 % |
+| Australie | 34 % |
+| Irlande | 33 % |
+| Nouvelle-Zélande | 31 % |
+| Suisse | 25 % |
 
+### Durée moyenne ou médiane du mariage avant divorce (en années)
 
-    <script>
-        const wrapLabel = (label) => {
-            const maxLength = 16;
-            if (label.length <= maxLength) return label;
-            const words = label.split(' ');
-            let lines = [];
-            let currentLine = '';
-            words.forEach(word => {
-                if ((currentLine + ' ' + word).length > maxLength) {
-                    lines.push(currentLine);
-                    currentLine = word;
-                } else {
-                    currentLine = currentLine ? currentLine + ' ' + word : word;
-                }
-            });
-            lines.push(currentLine);
-            return lines;
-        };
+| Pays | Durée observée |
+|---|---:|
+| Canada | 12,8 à 15,3 ans |
+| France | environ 15 ans |
+| Allemagne | environ 14,8 ans |
+| Royaume-Uni | environ 12,9 ans |
+| Australie | 8,5 à 13 ans |
+| Danemark | 5 à 9 ans |
 
-        const tooltipTitleCallback = (tooltipItems) => {
-            const item = tooltipItems[0];
-            let label = item.chart.data.labels[item.dataIndex];
-            if (Array.isArray(label)) {
-                return label.join(' ');
-            } else {
-                return label;
-            }
-        };
-        
-        const verticalBarOptions = {
-            responsive: true,
-            maintainAspectRatio: false,
-            plugins: {
-                legend: { display: false },
-                tooltip: {
-                    callbacks: { title: tooltipTitleCallback },
-                    backgroundColor: '#0B3954',
-                    titleColor: '#BFD7EA',
-                    bodyColor: '#FFFFFF',
-                    padding: 10,
-                    cornerRadius: 4,
-                }
-            },
-            scales: {
-                y: {
-                    beginAtZero: true,
-                    grid: { color: 'rgba(0,0,0,0.05)' },
-                    ticks: { color: '#0B3954', font: { weight: '600' }, callback: (val) => val + '%' }
-                },
-                x: {
-                    grid: { display: false },
-                    ticks: { color: '#0B3954' }
-                }
-            }
-        };
+## Évolution des tendances du divorce et « divorce gris »
 
-         const horizontalBarOptions = {
-            indexAxis: 'y',
-            responsive: true,
-            maintainAspectRatio: false,
-            plugins: {
-                legend: { display: false },
-                tooltip: {
-                    callbacks: { title: tooltipTitleCallback },
-                    backgroundColor: '#0B3954',
-                    titleColor: '#BFD7EA',
-                    bodyColor: '#FFFFFF',
-                    padding: 10,
-                    cornerRadius: 4,
-                }
-            },
-            scales: {
-                x: {
-                    beginAtZero: true,
-                    grid: { color: 'rgba(0,0,0,0.05)' },
-                    ticks: { color: '#0B3954', font: { weight: '600' }, callback: (val) => val + '%' }
-                },
-                y: {
-                    grid: { display: false },
-                    ticks: { color: '#0B3954' }
-                }
-            }
-        };
+Dans plusieurs pays occidentaux, le taux global de divorce a reculé au fil des décennies récentes. Aux États-Unis, par exemple, le taux global pour 1 000 habitants est passé d'environ 4,2 dans les années 1990 à 3,8 dans les années 2000, 3,2 dans les années 2010 et 2,4 en 2022.
 
-        const divorceData = [
-            { country: 'Portugal', rate: 92 },
-            { country: 'Espagne', rate: 86 },
-            { country: 'France', rate: 55 },
-            { country: 'États-Unis', rate: 45 },
-            { country: 'Australie', rate: 43 },
-            { country: 'Royaume-Uni', rate: 42 },
-            { country: 'Canada', rate: 38 },
-            { country: 'Allemagne', rate: 36 }
-        ].sort((a,b) => b.rate - a.rate);
+Dans le même temps, une contre-tendance nette s'est installée : celle du **divorce gris**, chez les couples plus âgés.
 
-        new Chart(document.getElementById('divorceRateChart'), {
-            type: 'bar',
-            data: {
-                labels: divorceData.map(d => d.country),
-                datasets: [{
-                    label: 'Taux de Divorce',
-                    data: divorceData.map(d => d.rate),
-                    backgroundColor: '#087E8B',
-                    borderColor: '#0B3954',
-                    borderWidth: 2
-                }]
-            },
-            options: verticalBarOptions
-        });
+### Le paradoxe du « divorce gris »
 
-        const infidelityData = [
-            { country: 'Danemark', rate: 46 }, { country: 'Allemagne', rate: 45 }, { country: 'Italie', rate: 45 },
-            { country: 'France', rate: 43 }, { country: 'Norvège', rate: 41 }, { country: 'Belgique', rate: 40 },
-            { country: 'Espagne', rate: 39 }, { country: 'Royaume-Uni', rate: 36 }, { country: 'Canada', rate: 36 },
-            { country: 'États-Unis', rate: 35 }, { country: 'Pays-Bas', rate: 35 }, { country: 'Suède', rate: 35 },
-            { country: 'Portugal', rate: 35 }, { country: 'Autriche', rate: 35 }, { country: 'Islande', rate: 35 },
-            { country: 'Australie', rate: 34 }, { country: 'Irlande', rate: 33 }, { country: 'N.-Zélande', rate: 31 },
-            { country: 'Suisse', rate: 25 }
-        ].sort((a,b) => a.rate - b.rate);
+Aux États-Unis, alors que le taux de divorce global a atteint son plus bas niveau en cinquante ans, le taux chez les personnes de 65 ans et plus a **triplé** depuis les années 1990 — passant d'environ 5 % dans les années 1990 à 8 % dans les années 2000, 10 % dans les années 2010 et autour de 15 % en 2022. L'allongement de l'espérance de vie et l'évolution des attentes sur la qualité du lien redéfinissent durablement les relations après vingt ou trente ans de mariage.
 
-        new Chart(document.getElementById('infidelityRateChart'), {
-            type: 'bar',
-            data: {
-                labels: infidelityData.map(d => d.country),
-                datasets: [{
-                    label: "Taux d'Infidélité",
-                    data: infidelityData.map(d => d.rate),
-                    backgroundColor: '#FF5A5F',
-                    borderColor: '#C81D25',
-                    borderWidth: 2
-                }]
-            },
-            options: horizontalBarOptions
-        });
+## Principales causes de divorce : infidélité et engagement
 
-        const durationData = [
-            { country: 'Canada', value: [12.8, 15.3] },
-            { country: 'Allemagne', value: 14.8 },
-            { country: 'France', value: 15 },
-            { country: 'Royaume-Uni', value: 12.9 },
-            { country: 'Australie', value: [8.5, 13.0] },
-            { country: 'Danemark', value: [5, 9] },
-        ].sort((a, b) => (Array.isArray(b.value) ? b.value[1] : b.value) - (Array.isArray(a.value) ? a.value[1] : a.value));
+De nombreuses facteurs concourent à une séparation, mais l'infidélité figure régulièrement parmi les catalyseurs majeurs — souvent comme la goutte d'eau qui fait déborder un vase déjà fragilisé.
 
-         new Chart(document.getElementById('durationChart'), {
-            type: 'bar',
-            data: {
-                labels: durationData.map(d => d.country),
-                datasets: [{
-                    label: 'Durée en années',
-                    data: durationData.map(d => d.value),
-                    backgroundColor: '#6A4C93',
-                    borderColor: '#3c2a52',
-                    borderWidth: 2,
-                    borderSkipped: false,
-                }]
-            },
-            options: {
-                indexAxis: 'y',
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: { display: false },
-                    tooltip: {
-                         callbacks: {
-                            label: function(context) {
-                                let label = context.dataset.label || '';
-                                const value = context.raw;
-                                if (Array.isArray(value)) {
-                                    return `${label}: ${value[0]} - ${value[1]} ans`;
-                                }
-                                return `${label}: ${value} ans`;
-                            }
-                        }
-                    }
-                },
-                scales: {
-                    x: {
-                        beginAtZero: true,
-                        title: { display: true, text: 'Années' }
-                    }
-                }
-            }
-        });
-        
-        new Chart(document.getElementById('trendsChart'), {
-            type: 'line',
-            data: {
-                labels: ['1990s', '2000s', '2010s', '2022'],
-                datasets: [{
-                    label: 'Taux de divorce global (É.-U.)',
-                    data: [4.2, 3.8, 3.2, 2.4],
-                    borderColor: '#087E8B',
-                    backgroundColor: 'rgba(8, 126, 139, 0.1)',
-                    fill: true,
-                    tension: 0.3,
-                    yAxisID: 'y'
-                }, {
-                    label: 'Taux de "Divorce Gris" (65+)',
-                    data: [5, 8, 10, 15],
-                    borderColor: '#FF5A5F',
-                    backgroundColor: 'rgba(255, 90, 95, 0.1)',
-                    fill: true,
-                    tension: 0.3,
-                    yAxisID: 'y1'
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: { position: 'bottom', labels: { color: '#0B3954' }},
-                    tooltip: {
-                        mode: 'index',
-                        intersect: false,
-                        callbacks: { title: tooltipTitleCallback },
-                        backgroundColor: '#0B3954',
-                        titleColor: '#BFD7EA',
-                        bodyColor: '#FFFFFF',
-                        padding: 10,
-                        cornerRadius: 4,
-                    }
-                },
-                scales: {
-                    y: {
-                        type: 'linear',
-                        display: true,
-                        position: 'left',
-                        title: { display: true, text: 'Taux global (pour 1k hab.)', color: '#087E8B' }
-                    },
-                    y1: {
-                        type: 'linear',
-                        display: true,
-                        position: 'right',
-                        title: { display: true, text: 'Taux "Divorce Gris" (%)', color: '#FF5A5F' },
-                        grid: { drawOnChartArea: false }
-                    }
-                }
-            }
-        });
+### Principales raisons de divorce citées (%)
 
-        const reasonsData = {
-            labels: ["Manque d'engagement", "Infidélité", "Disputes excessives", "Marié(e) trop jeune", "Problèmes financiers", "Abus de substances"],
-            data: [75, 59.6, 57.7, 45.1, 36.1, 34.1]
-        };
-        new Chart(document.getElementById('reasonsChart'), {
-            type: 'doughnut',
-            data: {
-                labels: reasonsData.labels.map(label => wrapLabel(label)),
-                datasets: [{
-                    data: reasonsData.data,
-                    backgroundColor: ['#0B3954', '#FF5A5F', '#087E8B', '#F9C80E', '#6A4C93', '#BFD7EA'],
-                    borderColor: '#ffffff',
-                    borderWidth: 3
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: {
-                        position: 'bottom',
-                        labels: { color: '#0B3954', boxWidth: 15, padding: 20 }
-                    },
-                    tooltip: {
-                        callbacks: { 
-                            title: tooltipTitleCallback,
-                            label: function(context) {
-                                let label = tooltipTitleCallback([context]) || '';
-                                if (label) {
-                                    label += ': ';
-                                }
-                                if (context.parsed !== null) {
-                                    label += context.parsed + '%';
-                                }
-                                return label;
-                            }
-                        },
-                         backgroundColor: '#0B3954',
-                         titleColor: '#BFD7EA',
-                         bodyColor: '#FFFFFF',
-                         padding: 10,
-                         cornerRadius: 4,
-                    }
-                }
-            }
-        });
-        
-        // Accordion logic
-        const accordionHeader = document.getElementById('accordion-header');
-        const accordionContent = document.getElementById('accordion-content');
-        const accordionArrow = document.getElementById('accordion-arrow');
+| Cause citée | Part des répondants (%) |
+|---|---:|
+| Manque d'engagement | 75 % |
+| Infidélité | 59,6 % |
+| Disputes excessives | 57,7 % |
+| Marié(e) trop jeune | 45,1 % |
+| Problèmes financiers | 36,1 % |
+| Abus de substances | 34,1 % |
 
-        accordionHeader.addEventListener('click', () => {
-            if (accordionContent.style.maxHeight) {
-                accordionContent.style.maxHeight = null;
-                accordionArrow.style.transform = 'rotate(0deg)';
-            } else {
-                accordionContent.style.maxHeight = accordionContent.scrollHeight + "px";
-                accordionArrow.style.transform = 'rotate(180deg)';
-            }
-        });
+### Le rôle de l'infidélité — et plus qu'une seule cause
 
-    </script>
+L'infidélité apparaît comme l'une des causes les plus fréquemment citées de divorce, mais elle est rarement isolée. Dans une part encore plus importante des ruptures, le **manque d'engagement** (environ 75 %) et l'accumulation de disputes non résolues précèdent la fracture. Comprendre ce qui s'est réellement joué dans la relation permet d'éviter les lectures trop simplistes — et de savoir ce qui relève d'une reconstruction possible ou d'une séparation inévitable.
 
-</body>
-</html>
+## Impact de la technologie et des normes sociales sur les couples
 
-Toutes les données sont à titre informatif. Les méthodologies et normes de rapport varient selon la source et le pays.
+Les relations d'aujourd'hui se transforment sous l'effet de deux évolutions de fond :
+
+* **Le paradoxe technologique.** Si les applications et réseaux sociaux facilitent les rencontres et aident à former une part importante des couples, leur usage intensif est aussi associé à un risque accru de tension et de séparation. La « cyber-infidélité » rend la tromperie plus accessible — mais aussi plus facile à découvrir, ce qui intensifie la crise et la méfiance lors de la découverte.
+* **L'indépendance économique féminine.** Avec l'autonomie financière croissante des femmes, la dépendance matérielle n'est plus une raison principale de rester dans un mariage insatisfaisant. Dans de nombreux pays occidentaux, les femmes initient aujourd'hui environ 60 à 70 % des procédures de divorce.
+
+## Ce que ces chiffres disent — et ce qu'ils ne disent pas
+
+Les statistiques décrivent des tendances collectives, jamais votre histoire à votre place. Elles montrent deux choses essentielles : vous êtes loin d'être seul face à cette épreuve, et une rupture n'est presque jamais un événement isolé tombé du ciel sans signes préalables.
+
+Comprendre ces dynamiques permet de reprendre de la lucidité au moment où tout semble confus. Pour approfondir les mécanismes du désengagement conjugal :
+
+{% assign post_url = '/infid%C3%A9lit%C3%A9/homme/Comment-les-femmes-terminent-leur-mariage/' %}
+{% include link-to-post.html %}
+
+Et pour voir les leviers concrets qui restent entre vos mains afin de sauver votre couple quand tout semble bloqué :
+
+{% assign post_url = '/relation/homme/comment-sauver-son-couple/' %}
+{% include link-to-post.html %}
+
+Et si la lecture de ces chiffres réveille une anxiété lourde, une insomnie durable ou un sentiment d'impasse, ne restez pas seul avec cette charge : en parler à un médecin ou à un psychologue est un appui concret pour traverser la crise sans vous épuiser.
+
+## Sources et références sur les statistiques de divorce
+
+Les données présentées ci-dessus synthétisent des tendances issues des organismes statistiques publics suivants :
+
+* **INSEE (France)** — Statistiques sur les mariages, pactes civils de solidarité et divorces en France ([insee.fr](https://www.insee.fr/fr/statistiques)).
+* **OCDE** — Données sur la famille, les unions et les divorces ([oecd.org](https://www.oecd.org/fr/)).
+* **Office for National Statistics — ONS (Royaume-Uni)** — Statistics on divorce in England and Wales ([ons.gov.uk](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/divorce)).
+* **CDC / National Center for Health Statistics (États-Unis)** — Marriage and divorce data ([cdc.gov](https://www.cdc.gov/nchs/fastats/marriage-divorce.htm)).
+* **Statistique Canada** — Données sur les divorces au Canada ([statcan.gc.ca](https://www.statcan.gc.ca/fr/debut)).
+* **Australian Bureau of Statistics — ABS (Australie)** — Marriages and divorces, Australia ([abs.gov.au](https://www.abs.gov.au/statistics/people/people-and-communities/marriages-and-divorces-australia)).
+
+*Note : toutes ces données sont fournies à titre informatif. Les méthodologies de collecte, les périodes de référence et les définitions juridiques du divorce varient d'un pays et d'une source à l'autre.*
 
 *******************************
 {% include cta.html %}

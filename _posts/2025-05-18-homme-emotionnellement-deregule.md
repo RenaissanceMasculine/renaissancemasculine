@@ -2,10 +2,11 @@
 layout: post
 title: "Dérégulation Émotionnelle : Comprendre, Surmonter la Rumination et Retrouver la Souveraineté"
 author: "Guillaume"
+description: "Dérégulation émotionnelle et rumination chez l'homme : comprenez ce qui vous submerge et découvrez des pistes concrètes pour retrouver votre calme intérieur."
 image: 
   path: /images/infidelite-hero.png
   thumbnail: /images/cycle-rumination.svg
-  caption: "Te sens-tu pris dans une cycle de ruminations?"
+  caption: "Te sens-tu pris dans un cycle de ruminations ?"
 categories:
   - Homme
   - Mental
@@ -13,7 +14,7 @@ tags:
   - Relation
   - Homme
   - Mental
-last_modified_at: 2025-05-18T21:00:52-05:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 Un homme émotionnellement dérégulé est un homme prisonnier de ses propres réactions. 
 
@@ -86,7 +87,7 @@ Face à ce chaos interne, une stratégie d'adaptation fréquente mais destructri
 
 ## La vraie solution : apprendre à se réguler soi-même et à briser le cycle de la rumination
 
-Avant d'explorer les solutions, il est crucial de comprendre une chose fondamentale : **<span style="background-color: yellow">la rumination est un problème ancré émotionnellement</span>**, et non pas un problème logique. C'est précisément pourquoi tenter de "rationaliser" le problème ou de se raisonner s'avère souvent inefficace. Par exemple, on peut consciemment savoir que le pire scénario que l'on rumine a très peu de chances de se produire, et pourtant, le cycle d'anxiété et de focalisation sur ce "pire" continue, car l'émotion a pris les commandes. La vraie sortie se trouve donc dans l'apprentissage de la régulation émotionnelle.
+Avant d'explorer les solutions, il est crucial de comprendre une chose fondamentale : **la rumination est un problème ancré émotionnellement**, et non pas un problème logique. C'est précisément pourquoi tenter de "rationaliser" le problème ou de se raisonner s'avère souvent inefficace. Par exemple, on peut consciemment savoir que le pire scénario que l'on rumine a très peu de chances de se produire, et pourtant, le cycle d'anxiété et de focalisation sur ce "pire" continue, car l'émotion a pris les commandes. La vraie sortie se trouve donc dans l'apprentissage de la régulation émotionnelle.
 
 La clé durable réside dans le développement de la capacité à **s'auto-réguler**. Cela implique un travail conscient pour :
 

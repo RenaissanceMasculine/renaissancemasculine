@@ -14,7 +14,7 @@ tags:
   - Relation
   - Homme
   - Divorce
-last_modified_at: 2026-11-30T23:45:00-06:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 Tu viens de l'entendre. Peut-être hier soir, dans la cuisine, pendant que les enfants dormaient. « Je veux divorcer. » Trois mots, et la question s'installe, brutale : « ma femme veut divorcer mais pas moi : que faire ». Depuis, tout s'accélère dans ta tête : le logement, la garde, l'argent, l'avocat, le regard des autres. Tu ne dors plus. Tu rejoues chaque conversation. Tu cherches la phrase qui va tout réparer.
 
@@ -67,6 +67,8 @@ Comprendre comment elle en est arrivée là ne la fera pas revenir, mais ça t'�
 Sois lucide : **tu ne contrôles pas sa décision.** Tu ne peux pas la forcer à rester, ni la convaincre par la logique — elle n'agit pas sur le même plan que toi. **Tu contrôles ton positionnement** : ta stabilité, ta communication, ta présence de père, et les choix que tu fais cette semaine.
 
 Et je ne vais pas te vendre la formule qui la fait revenir. Personne d'honnête ne peut te la vendre. Ce que je peux te dire, c'est que dans cette période, les hommes qui s'en sortent sont ceux qui arrêtent de courir après sa décision pour se concentrer sur ce qui dépend d'eux.
+
+Et une limite honnête : si l'annonce du divorce t'a coupé le sommeil depuis des semaines, si tu n'arrives plus à t'alimenter, à travailler ou à rester présent pour tes enfants, ou si des pensées noires s'imposent, aucun plan de trente jours ne remplace un soutien médical ou psychologique. Consulte un médecin ou un psychologue dès cette semaine — ce n'est pas céder, c'est protéger l'homme dont tes enfants ont besoin.
 
 Te voilà avec les bases : tu sais distinguer l'urgent du paraît-urgent, tu connais les erreurs à éviter, et tu as un plan pour les trente prochains jours. Mais comprendre ne suffit pas quand tout s'accélère. Il te faut un cadre, et des hommes qui savent exactement ce que tu traverses.
 

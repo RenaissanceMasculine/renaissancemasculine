@@ -14,7 +14,7 @@ tags:
   - Soutien
   - Résilience
   - Homme
-last_modified_at: 2026-12-17T23:30:00-06:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 
 Personne ne t'a jamais appris à **se pardonner ses erreurs**. Pardonner aux autres, on t'a montré : la main tendue, les excuses, le temps qui fait son œuvre. Te pardonner, toi — quand ta faute est réelle — personne ne t'a donné le mode d'emploi.

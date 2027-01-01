@@ -15,7 +15,7 @@ tags:
   - Dispute
   - Relation
 description: "Ma femme est sur la défensive et se braque pour un rien ? Pourquoi chaque dispute recharge tout l'historique, et comment désamorcer sans supplier ni céder."
-last_modified_at: 2026-11-26T23:55:00-06:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 
 Tu poses une phrase simple — un besoin, une remarque, même une question anodine — et son visage se ferme. Elle se braque pour un rien. Ta femme est sur la défensive, et en trente secondes tu es en train de te justifier, de t'excuser, de supplier presque, alors que tu n'as rien fait de mal.
@@ -102,6 +102,8 @@ Quatre réflexes qui transforment une étincelle en incendie :
 Tu ne contrôles pas ses épines. Tu ne contrôles pas les croyances qu'elle s'est construites. Tu contrôles une seule chose : **ta réponse**.
 
 Quand tu arrêtes de supplier, de te justifier et de contre-attaquer, tu changes la seule variable qui t'appartient — toi. Et c'est parfois suffisant pour que tout le système se mette à changer autour de toi. Pas parce qu'elle a soudain décidé d'être raisonnable. Parce qu'un homme calme face à une tempête finit par calmer la mer.
+
+Et une limite honnête : désamorcer une dispute suppose que chacun reste dans un échange respectueux. Si les conflits tournent aux insultes quotidiennes, aux menaces, ou si cette tension permanente détruit ton sommeil et ta santé, une formule ne suffit plus. Protège ton cadre et parle-en à un professionnel — un médecin, un psychologue, ou un intervenant spécialisé si la sécurité est en jeu. Tenir une frontière commence aussi par ne pas rester seul face à ce qui dépasse le couple.
 
 Tu as maintenant la mécanique et la formule. Ce qui te manque, c'est le plan : quoi faire ensuite, dans l'ordre, quand la défensive est installée depuis des années. C'est exactement pour ça que j'ai construit la communauté et le Guide PHOENIX.
 

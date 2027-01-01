@@ -14,7 +14,7 @@ tags:
   - Relation
   - Homme
   - Infidélité
-last_modified_at: 2026-11-30T23:45:00-06:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 
 Le silence. Les fleurs. Les longues explications. Tu as tout essayé, et rien n'a bougé. La question te hante : **comment sauver son couple quand tout semble perdu** ?
@@ -131,6 +131,10 @@ Et une fois cette base retrouvée, une autre question revient presque toujours :
 
 {% assign post_url = '/relation/homme/comment-raviver-la-flamme-dans-un-couple/' %}
 {% include link-to-post.html %}
+
+### Une limite honnête, avant d'avancer
+
+Si la crise te coupe du sommeil depuis des semaines, si tu tiens à coups d'alcool ou si des pensées noires traversent ton esprit, aucun couple ne se sauve depuis l'épuisement total. Parle-en à un médecin ou à un psychologue : ce n'est pas abandonner ton couple, c'est te donner les appuis nécessaires pour tenir debout — pour toi et pour tes enfants.
 
 ## Et maintenant, le plan
 

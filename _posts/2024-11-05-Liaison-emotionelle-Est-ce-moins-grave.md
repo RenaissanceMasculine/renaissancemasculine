@@ -1,6 +1,7 @@
 ---
 title: "Liaison Émotionnelle: Est-ce Moins Grave?"
 author: "Guillaume"
+description: "Liaison émotionnelle : est-ce vraiment moins grave qu'une infidélité physique ? Comprenez ce qui se joue réellement et pourquoi il ne faut pas minimiser."
 image: 
   path: /images/infidelite-hero.png
   thumbnail: /images/femme-distante.jpg
@@ -12,13 +13,13 @@ tags:
   - Infidélité
   - Relation
   - Homme
-last_modified_at: 2024-11-05T21:00:52-05:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 Comment découvrir la vérité sur l'affaire émotionnelle de votre femme... Ce que les hommes doivent savoir pour éviter d'être entraînés petit à petit vers la séparation et le divorce.
 
 Avez-vous découvert que votre femme communiquait avec un autre homme ? Votre femme a-t-elle avoué avoir des "sentiments" pour quelqu'un d'autre ? Affirme-t-elle que c'est uniquement émotionnel et non "physique" ?
 
-# Votre femme vous a-t-elle avoué une liaison émotionnelle ?
+## Votre femme vous a-t-elle avoué une liaison émotionnelle ?
 
 Malheureusement, les hommes ont souvent tendance à croire les déclarations de leurs femmes selon lesquelles l'affaire n'est pas sexuelle, pour découvrir plus tard que leurs femmes mentaient. La réalité est que les femmes mentent presque toujours au sujet de l'aspect sexuel de leurs affaires. Mais avant d'expliquer pourquoi, je pense qu'il est important de souligner que les hommes font souvent l'erreur de minimiser la signification d'une liaison émotionnelle, eux aussi.
 
@@ -26,7 +27,7 @@ Vous voyez, même si votre femme n'a pas de relations sexuelles avec son partena
 
 Malheureusement, il n'est pas rare que les hommes pensent qu'aucun réel préjudice n'est causé tant qu'un pénis n'est pas entré dans le vagin de leur femme. Les hommes se laissent souvent croire que les liaisons émotionnelles sont d'une manière ou d'une autre une moindre trahison que les liaisons sexuelles. Ils se trompent en croyant que les liaisons émotionnelles ne sont pas aussi graves ou destructrices pour le mariage que les liaisons sexuelles ; et c'est précisément pourquoi les femmes mentent au sujet de l'aspect sexuel de leurs affaires.
 
-# Contrairement à ce que vous pouvez penser, ou vouloir croire, les affaires émotionnelles tournent autour de sexe.
+## Contrairement à ce que vous pouvez penser, ou vouloir croire, les affaires émotionnelles tournent autour de sexe.
 
 Les hommes doivent comprendre que les liaisons émotionnelles ne sont PAS plus moralement acceptables que les liaisons sexuelles. Les hommes qui ne comprennent pas cela sont incités à accepter petit à petit la participation continue de leurs femmes avec leur partenaire d'affaire, et ils sont également incités à des séparations et des divorces.
 

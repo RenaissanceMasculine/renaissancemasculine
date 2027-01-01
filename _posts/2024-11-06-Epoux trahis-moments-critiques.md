@@ -1,6 +1,7 @@
 ---
 title: "Infidélité féminine : 3 moments critiques pour sauver votre mariage"
 author: "Guillaume"
+description: "Après une infidélité féminine, 3 moments critiques décident de la suite de votre mariage. Apprenez à les traverser sans panique pour garder la maîtrise."
 image: 
   path: /images/infidelite-hero.png
   thumbnail: /images/mari-face-cassee.webp
@@ -12,11 +13,11 @@ tags:
   - Infidélité
   - Relation
   - Homme
-last_modified_at: 2024-11-06T21:00:52-05:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 Mari trompé... Je sais que vous êtes confus et que vous ne savez pas quoi faire, mais ne paniquez pas. Apprenez comment prendre les bonnes mesures dans le bon ordre pour sauver votre mariage.
 
-# Maitrisez ces 3 moments critiques pour sauver votre mariage.
+## Maîtrisez ces 3 moments critiques pour sauver votre mariage.
 
 
 Il y a beaucoup d'informations fausses et contradictoires circulant sur ce que vous devriez ou ne devriez pas faire après avoir découvert l'infidélité de votre femme. Il peut donc être difficile de savoir ce qui pourrait fonctionner et ce qui pourrait en réalité aggraver les choses. 
@@ -36,7 +37,7 @@ Mais d'abord, vous devez démêler le problème de ne pas savoir quoi faire; du 
 
 Le véritable problème pour beaucoup d'hommes après que leur femme les ait trompés, est qu'ils ne peuvent pas faire ce qu'ils ont besoin de faire - pas encore.
 
-# La priorité est à la régulation émotionnelle
+## La priorité est à la régulation émotionnelle
 
 Par exemple, je suis sûr que vous avez déjà lu plusieurs fois qu'il faut lâcher prise complètement pour sauver son mariage. Mais si vous êtes comme beaucoup d'hommes après que leur femme les ait trompés, vous ne pouvez pas le faire - parce que vous êtes trop déstabilisé et vous ne fonctionnez pas encore assez bien. 
 
@@ -50,7 +51,7 @@ Comme Andrew Marshall le déclare dans son livre:
 >
 > "davantage de relations se brisent à ce stade en raison de la panique du mari que de la détermination de la femme à partir."
 
-# Vous avez le temps de sauver votre mariage... alors ne paniquez pas
+## Vous avez le temps de sauver votre mariage… alors ne paniquez pas
 
 Si vous avez essayé d'améliorer les choses entre vous et votre femme, vous avez peut-être déjà remarqué que vous ne pouvez tout simplement pas faire de progrès cohérents. Au lieu de cela, vous faites un pas en avant, puis un ou deux pas en arrière. Cela se produit parce que vous êtes pris dans une boucle, et vous êtes pris dans une boucle parce qu'il y a 3 points critiques dans le processus de décision de votre femme qui se répètent encore et encore. Si ces points critiques se répètent trop de fois sans être correctement traités, votre mariage prend fin, et il n'y a pas de retour en arrière.
 
@@ -71,7 +72,7 @@ Et si la confiance est déjà brisée, sachez qu'elle peut se reconstruire — n
 {% assign post_url = '/homme/reconqu%C3%AAte/comment-reconstruire-la-confiance-apres-une-infidelite/' %}
 {% include link-to-post.html %}
 
-n fait, il faut généralement de 12 à 24 mois pour qu'un mariage d'au moins quatre ans atteigne le point de rupture - le point où il n'y a pas de retour en arrière - et cela "après" la découverte de l'affaire. Mais il n'y a aucun moyen de savoir à l'avance quel point critique sera le dernier à mettre fin au mariage. 
+En fait, il faut généralement de 12 à 24 mois pour qu'un mariage d'au moins quatre ans atteigne le point de rupture - le point où il n'y a pas de retour en arrière - et cela "après" la découverte de l'affaire. Mais il n'y a aucun moyen de savoir à l'avance quel point critique sera le dernier à mettre fin au mariage. 
 
 Donc, vous devez cesser de repousser la maîtrise de vos émotions - car la maîtrise de vos émotions est la clé pour maîtriser les moments critiques. Maîtrisez les 3 moments critiques et créez le résultat que vous souhaitez.
 
