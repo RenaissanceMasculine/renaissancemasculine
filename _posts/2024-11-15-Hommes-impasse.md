@@ -1,6 +1,7 @@
 ---
 title: "Es-tu dans l'impasse?"
 author: "Guillaume"
+description: "Homme dans l'impasse en couple ou après une infidélité : identifiez les 5 blocages qui vous enferment et les leviers concrets pour reprendre votre route."
 image: 
   path: /images/infidelite-hero.png
   thumbnail: /images/dead-end.jpg
@@ -12,13 +13,13 @@ tags:
   - Relation
   - Homme
   - Mental
-last_modified_at: 2024-11-06T21:00:52-05:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 
 Voici les 5 principales raisons pour lesquelles les hommes se sentent coincés dans leur vie et/ou leur relation, et ce, d'autant plus en cas d'adultère.
 
 ****************************************
-# 5 principales raisons pour lesquelles les hommes sont dans l'impasse:
+## Les 5 principales raisons pour lesquelles les hommes sont dans l'impasse
 
 ## 1. Ils ne se valorisent pas
 
@@ -57,7 +58,7 @@ Ou alors, il se tournera vers elle pour qu'elle le rassure sur lui-même et lui 
 
 Et ces deux scénarios mènent au point n°4
 
-## 4. Il ne sais pas commnuniquer
+## 4. Il ne sait pas communiquer
 Non seulement il ne comprend pas les besoins de sa partenaire ni ne sait se réguler émotionnellement, mais en plus, il ne sait bien souvent pas communiquer non plus.
 
 Il se retrouve pris dans un cercle vicieux où chaque parole échangée devient une source de malentendus.
@@ -80,11 +81,11 @@ Ce qui nous amène au point n°5
 Et tout cela est symptomatique du fait qu'il n'a pas d'orientation et un système de valeurs solide pour sa vie, autour desquels il peut contextualiser tous ses comportements. Une orientation qui dicte le genre de personnes qu'il laisse entrer dans sa vie... parce que s'il ne le fait pas... Ses valeurs seraient une boussole dans sa prise de décisions.
 Cette vision passe à la trappe avec les exigences pour tout le monde.
 
-Pourquoi ? Parce qu'il ne se valorise pas, il ne comprend pas que les femmes ont besoin de ressentir cette vision pour être en sécurité, et il a peu ou pas de maîtrise de soi émotionnelle pour faire avancer les choses quand il n'en a pas envie, ou si sa femme perd la tête ou lui prend la tête pendant la journée et qu'il abdique dans sa commnunication.
+Pourquoi ? Parce qu'il ne se valorise pas, il ne comprend pas que les femmes ont besoin de ressentir cette vision pour être en sécurité, et il a peu ou pas de maîtrise de soi émotionnelle pour faire avancer les choses quand il n'en a pas envie, ou si sa femme perd la tête ou lui prend la tête pendant la journée et qu'il abdique dans sa communication.
 
 Il est constamment paralysé, et donc toute la dynamique sexuelle et son bonheur général disparaissent. Il se traîne chaque jour en se disant : "C'est ma vie... c'est dur... mais c'est ma vie" et ne fait absolument rien pour changer les choses...
 
-# Un Homme est souvent dans l'impasse car:
+## Un homme est souvent dans l'impasse car :
 * il ne se valorise pas,
 * il ne comprend pas les femmes,
 * il n'a aucune maîtrise émotionnelle,

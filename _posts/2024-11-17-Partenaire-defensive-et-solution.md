@@ -1,6 +1,7 @@
 ---
 title: "Votre partenaire est-elle sur la défensive?"
 author: "Guillaume"
+description: "Votre partenaire se braque dès que vous parlez ? Comprenez les mécanismes de la défensive dans le couple et désamorcez les tensions sans vous oublier."
 image: 
   path: /images/infidelite-hero.png
   thumbnail: /images/communication-defensive.webp
@@ -13,12 +14,12 @@ tags:
   - Homme
   - Communication
   - Dispute
-last_modified_at: 2024-05-18T21:00:52-05:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 Vous exprimez vos besoins, vos sentiments, ou émettez une critique constructive, et votre partenaire se braque ?  Ce comportement défensif est courant, mais il est possible de le désamorcer pour avoir des conversations plus constructives.
 Améliorer la communication au sein de votre couple est essentiel pour surmonter les difficultés et les conflits.
 
-# Pourquoi votre partenaire est-elle sur la défensive ?
+## Pourquoi votre partenaire est-elle sur la défensive ?
 
 Cet article explore les raisons pour lesquelles votre partenaire peut se mettre sur la défensive lorsque vous exprimez vos besoins, vos sentiments ou des critiques. Nous allons analyser ce phénomène et vous proposer des solutions pour améliorer la communication et éviter les disputes inutiles.
 
@@ -103,7 +104,7 @@ Une fois que vous avez identifié le problème et créé un climat de confiance,
 ### 6. Passez à l'action
 N'oubliez pas que les paroles s'envolent, mais que les actions persistent.  Pour démontrer votre engagement et votre volonté de changement, il est essentiel de traduire vos paroles en actions concrètes.
 
-Votre partenaire sera plus encline à croire en votre sincérité si elle constate des changements réels dans votre comportement et implcation dans le couple. 
+Votre partenaire sera plus encline à croire en votre sincérité si elle constate des changements réels dans votre comportement et implication dans le couple. 
 
 ## L'importance de la communication et du respect mutuel
 
@@ -116,7 +117,7 @@ En suivant ces étapes et en agissant de manière concrète et cohérente, vous 
 
 Votre partenaire ressentira ainsi votre engagement et votre volonté de construire un avenir meilleur ensemble.  Être à l'écoute de ses besoins, faire preuve d'empathie et s'investir activement dans la résolution des problèmes étant autant de preuves tangibles de votre implication.  
 
-Cette présence masculine rassurante et constructive contribuera à renforcer la confiance et à créera un climat davantage propice à l'épanouissement du couple au fil du temps.
+Cette présence masculine rassurante et constructive contribuera à renforcer la confiance et à créer un climat davantage propice à l'épanouissement du couple au fil du temps.
 
 *******************************
 {% include cta.html %}

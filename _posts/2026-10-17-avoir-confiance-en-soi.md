@@ -14,7 +14,7 @@ tags:
   - Mental
   - Relation
 description: "Avoir confiance en soi après une infidélité ou une rupture : comprends pourquoi ta confiance s'est effondrée, et comment elle se reconstruit : par des preuves."
-last_modified_at: 2026-12-10T23:30:00-06:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 
 Tu vois le bout du tunnel. Tu ne pleures plus tous les soirs. Tu dors, tu travailles, tu t'occupes des enfants. Et pourtant, ta confiance n'est pas revenue. Quand tu te regardes dans le miroir, tu ne crois plus en l'homme qui te regarde.
@@ -130,6 +130,8 @@ Un dernier point pour ne pas mélanger les deux chantiers : la confiance en toi 
 
 {% assign post_url = '/homme/reconqu%C3%AAte/comment-reconstruire-la-confiance-apres-une-infidelite/' %}
 {% include link-to-post.html %}
+
+Et une limite honnête, avant d'aller plus loin : si le vide s'installe depuis des semaines — si tu ne dors plus, si tu n'arrives plus à tenir au travail ni avec tes enfants, ou si des pensées sombres reviennent — un article ne suffit pas. Parle-en à un médecin ou à un psychologue. Ce n'est pas un aveu de faiblesse : c'est poser un socle solide pour pouvoir reconstruire le reste.
 
 Te voilà avec la compréhension. Tu sais pourquoi ta confiance est tombée, et comment elle se reconstruit : par des preuves, pas par des pensées.
 

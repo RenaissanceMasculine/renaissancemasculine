@@ -1,10 +1,11 @@
 ---
 title: "Communication: ces comportements qui ruinent votre couple"
 author: "Guillaume"
+description: "Les 4 cavaliers de l'apocalypse de John Gottman détruisent le dialogue. Apprenez à les reconnaître et appliquez leurs antidotes concrets dans votre couple."
 image: 
   path: /images/infidelite-hero.png
   thumbnail: /images/apocalypse-comm.jpg
-  caption: "Les '4 cavaliers de l'apocalypse' qui detruisent votre communication."
+  caption: "Les '4 cavaliers de l'apocalypse' qui détruisent votre communication."
 categories:
   - Homme
   - Communication
@@ -13,7 +14,7 @@ tags:
   - Homme
   - Communication
   - Dispute
-last_modified_at: 2024-11-06T21:00:52-05:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 Les 4 Cavaliers de la Communication détruisent votre couple. Lisez cet article pour apprendre à reconnaître ces comportements et commencez à appliquer leurs remèdes.
 
@@ -21,7 +22,7 @@ Les 4 Cavaliers de la Communication détruisent votre couple. Lisez cet article 
 
 Dans les relations, la communication est la clé pour bâtir une connexion solide. Cependant, certains schémas négatifs peuvent s'installer et nuire profondément à la dynamique du couple. Le **Dr John Gottman**, expert en relations conjugales, a identifié quatre comportements destructeurs, qu'il appelle les "4 cavaliers de l'apocalypse" de la communication. Ces comportements, s’ils ne sont pas corrigés, peuvent entraîner des conflits récurrents, voire la rupture. Découvrons-les et voyons comment les remplacer par des approches positives.
 
-# Les "4 cavaliers de l'apocalypse" qui detruisent votre communication
+## Les "4 cavaliers de l'apocalypse" qui détruisent votre communication
 
 ## 1. La Critique
 La critique consiste à attaquer la personnalité ou le caractère de l’autre plutôt que de pointer un comportement spécifique. Elle transforme un problème ponctuel en une accusation généralisée.
@@ -81,7 +82,7 @@ C’est lorsque l’un des partenaires se ferme complètement, refuse de répond
 **Antidote :**
 Prenez une pause lorsque vous vous sentez surchargé(e) émotionnellement, mais assurez-vous de revenir à la discussion une fois que vous êtes plus calme.
 
-# Comment remplacer les Cavaliers par des Comportements Sains
+## Comment remplacer les Cavaliers par des Comportements Sains
 * Évitez de blâmer : Concentrez-vous sur les faits et vos ressentis, pas sur les attaques personnelles.
 * Exprimez de l’appréciation : Montrez de la reconnaissance, même pour de petites actions.
 * Responsabilisez-vous : Acceptez vos erreurs et soyez ouvert(e) au changement.
@@ -97,7 +98,7 @@ Prenez une pause lorsque vous vous sentez surchargé(e) émotionnellement, mais 
 
 
 
-# Pouls et signaux d’alarme de problèmes dans le couple
+## Pouls et signaux d’alarme de problèmes dans le couple
 Les « 4 cavaliers de la communication » ne signifient pas la fin inévitable d’une relation, mais ils sont des signaux d’alarme importants. 
 
 En les identifiant et en adoptant des stratégies de communication positives, vous pouvez transformer des conflits en opportunités de croissance. Prenez soin de votre couple, un mot bienveillant à la fois.

@@ -15,7 +15,7 @@ tags:
   - Infidélité
   - Relation
   - Homme
-last_modified_at: 2026-11-30T23:45:00-06:00
+last_modified_at: 2026-12-31T23:30:00-06:00
 ---
 
 Elle te jure que c'est fini, que tu peux vérifier son téléphone. Tu voudrais la croire — ton cœur ne suit pas. Tu cherches partout **comment reconstruire la confiance après une infidélité**.
@@ -108,7 +108,7 @@ Tu ne décides pas à sa place. Mais une partie du chantier t'appartient entièr
 
 Parler avec des hommes qui ont vécu la même chose est souvent plus simple qu'en parler à certains proches : les proches jugent, prennent parti, minimisent ou donnent des conseils que tu n'as pas demandés ; celui qui a traversé la même route comprend sans que tu aies besoin de te justifier. Et parfois, la reconstruction a besoin d'un tiers : un thérapeute, individuel ou de couple, n'est pas une défaite — c'est du matériel. Le professionnel traite la blessure, les pairs t'empêchent de la porter seul : les deux se complètent, jamais l'un contre l'autre.
 
-Et une limite honnête : parfois, la confiance ne revient pas. Rester et partir sont deux chemins dignes. Ce qui n'est pas digne, c'est de rester dans le doute permanent en espérant que le temps arrangera les choses à ta place.
+Et une limite honnête : parfois, la confiance ne revient pas. Rester et partir sont deux chemins dignes — ce qui ne l'est pas, c'est de rester dans le doute permanent en espérant que le temps arrange tout à ta place. Et si l'alerte ne redescend plus depuis des mois — insomnie durable, anxiété qui t'empêche de fonctionner, pensées sombres ou recours à l'alcool pour tenir —, un article ne suffit pas : parle-en à un médecin ou à un psychologue. Ce n'est pas un échec de la reconstruction, c'est le soin minimal pour rester debout.
 
 ## Et si tu crois en Dieu
 

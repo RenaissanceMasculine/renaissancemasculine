@@ -74,7 +74,7 @@ Raconter ton mariage à tes proches, c'est parfois nourrir un ressentiment qui v
 
 ### 4. Le professionnel (psy) : le cadre, pas le vécu
 
-Un psychologue, c'est un cadre confidentiel où personne n'est impliqué : personne ne prend parti, personne ne répète, personne ne garde ta rancune. Un bon thérapeute fait un travail qu'aucun pote ne fera : il voit tes mécanismes, il te les montre, il te donne des outils quand la blessure déborde. **Quand tu ne dors plus depuis des semaines, quand l'anxiété t'empêche de fonctionner, quand des pensées noires s'invitent — c'est vers un professionnel qu'il faut aller. Sans discussion.**
+Un psychologue, c'est un cadre confidentiel où personne n'est impliqué : personne ne prend parti, personne ne répète, personne ne garde ta rancune. Un bon thérapeute fait un travail qu'aucun pote ne fera : il voit tes mécanismes, il te les montre, il te donne des outils quand la blessure déborde. **Quand tu ne dors plus depuis des semaines, quand l'anxiété t'empêche de fonctionner, quand des pensées noires s'invitent — c'est vers un médecin ou un psychologue qu'il faut aller. Sans discussion.**
 
 Ce que je retiens de mon expérience et de celle de beaucoup d'hommes autour de moi : deux limites. La première, c'est le **déversement** — la séance où tu racontes ta vie, tu ressors soulagé pour 48 heures, et la semaine suivante tu racontes exactement la même histoire. Sans direction, parler n'est pas travailler. La seconde : **le pro n'a pas vécu ton territoire.** Il connaît la carte — les mécanismes, les schémas — mais il n'a pas marché dans la boue que tu traverses. Et tous ne connaissent pas la crise de trahison ni ce que cette épreuve fait à un homme.
 
